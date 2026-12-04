@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/cli/">
+    <Project Path="cli/YunYunCli.csproj" />
+  </Folder>
+  <Folder Name="/core/">
+    <Project Path="core/YunYunCore.csproj" />
+  </Folder>
+</Solution>
