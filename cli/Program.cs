@@ -347,8 +347,7 @@ static void PrintUsage()
 
     Options:
       -o, --output <dir>    Output directory
-                            Default: {defaultPath}
-                            ({defaultSource})
+                            Default: {defaultPath} ({defaultSource})
       --zip                 Package output as a .zip instead of an unpacked folder
       -d, --diffs <list>    Comma-separated 1-based difficulty numbers (1..4 items)
       --id <songId>         Override generated song.json ID
